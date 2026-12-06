@@ -1,0 +1,16 @@
+{
+  "name": "computer-use",
+  "displayName": "Computer Use (Native Desktop GUI Automation)",
+  "version": "1.0.0",
+  "description": "Zero-dependency native desktop GUI automation: 1:1 physical-pixel DPI screenshots, window management, UI Automation control center extraction, mouse actions, lossless clipboard CJK input, hotkeys, and sandbox diagnostics.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ziseputaopi",
+    "url": "https://github.com/ziseputaopi/native-computer-use"
+  },
+  "suggestedPrompts": [
+    "Diagnose desktop GUI access and list all visible windows with physical pixel bounds",
+    "Inspect UI Automation interactive controls and exact click coordinates of a target window",
+    "Capture a 1:1 physical-pixel screenshot of a desktop application window"
+  ]
+}
